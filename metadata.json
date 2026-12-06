@@ -1,0 +1,6 @@
+{
+  "name": "secp256k1 Structure Lab",
+  "description": "Rigorous algebraic cryptanalysis and mathematical structure research laboratory for secp256k1 and ECDLP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
